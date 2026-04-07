@@ -1,0 +1,29 @@
+.subnavbar-wrap {
+  background: #fff;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.subnavbar {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.subnavbar__link {
+  color: #444;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 999px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.subnavbar__link:hover,
+.subnavbar__link--active {
+  background: #d88b5d;
+  color: #fff;
+}
